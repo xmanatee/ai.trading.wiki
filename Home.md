@@ -8,3 +8,5 @@ https://www.kaggle.com/terms?token=x9zfCODqDdBO0SWXieS_x1hGGw9jobrIQlk6FJFVfslnV
 https://www.kaggle.com/terms?token=NMJdTZXbgZVddER_lAev0kCO2_sfMIPKu6HQqeay-eQ6soBTV3JIAidPWnbqv4ffXCI7eCQOdRmpUkKLf4uYfdBz9JgJgp-8V_QPBxX5Vunic1jH0k0Fw7H2Hiv3aRbEta8W5qrPBkAu9f2PVA8L2X_PqG5aMWe6-kRiujeYqXME8PFA40XhKL887uUd2IenaMbc_EBJhsLbWlxcZd9nuTzqAfI1
 
 https://www.cryptocompare.com/api/#-api-data-price-
+
+https://blog.patricktriest.com/analyzing-cryptocurrencies-python/
